@@ -4,6 +4,8 @@ PT-Gen Docker 镜像基于 [PT-Gen](https://github.com/BFDZ/PT-Gen) 最新版本
 
 源项目地址：[PT-Gen](https://github.com/BFDZ/PT-Gen)
 
+Docker 项目地址：[PT-Gen-docker](https://github.com/BFDZ/PT-Gen-docker)
+
 -----
 
 ### 一、Linux安装Docker  
@@ -81,12 +83,10 @@ PT-Gen Docker 镜像基于 [PT-Gen](https://github.com/BFDZ/PT-Gen) 最新版本
 ### 四、启动容器  
 1. 说明  
 	首次创建容器后，将自动启动容器
-
 2. 手动启动容器  
     ```
     docker start pt-gen
     ```
-
 3. 开始使用
 	访问主机的 `ip` 或者 `ip:你指定的端口` 即可打开 PT-Gen 页面，如果想要绑定域名可以使用 nginx 反代你设置的端口。
 
