@@ -1,10 +1,12 @@
 # Docker 部署 PT-Gen 教程
 -----
-PT-Gen Docker 镜像基于 [PT-Gen](https://github.com/BFDZ/PT-Gen) 最新版本构建，用于快速部署，解决环境不兼容的烦恼。
+PT-Gen Docker 镜像基于 [PT-Gen](https://github.com/BFDZ/PT-Gen) 最新版本构建，用于快速部署，免除环境不兼容的烦恼。
 
-源项目地址：[PT-Gen](https://github.com/BFDZ/PT-Gen)
+项目地址：[PT-Gen](https://github.com/BFDZ/PT-Gen)
 
-Docker 项目地址：[PT-Gen-docker](https://github.com/BFDZ/PT-Gen-docker)
+Docker 项目文件：[BFDZ/PT-Gen/master/Docker](https://github.com/BFDZ/PT-Gen/tree/master/Docker)
+
+Docker Hub:[bfdz/pt-gen](https://hub.docker.com/r/bfdz/pt-gen)
 
 -----
 
