@@ -6,7 +6,7 @@ PT-Gen Docker 镜像基于 [PT-Gen](https://github.com/BFDZ/PT-Gen) 最新版本
 
 Docker 项目文件：[BFDZ/PT-Gen/master/Docker](https://github.com/BFDZ/PT-Gen/tree/master/Docker)
 
-Docker Hub:[bfdz/pt-gen](https://hub.docker.com/r/bfdz/pt-gen)
+Docker Hub：[bfdz/pt-gen](https://hub.docker.com/r/bfdz/pt-gen)
 
 -----
 
